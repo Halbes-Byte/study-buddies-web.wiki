@@ -2,3 +2,5 @@ https://www.figma.com/proto/c7Jlnznx2uXA94s4SrKKOC/Lernaustauschplattform_Entwur
 
 link zum editierbaren vorschlag
 https://www.figma.com/design/c7Jlnznx2uXA94s4SrKKOC/Lernaustauschplattform_Entwurf?node-id=0-1&node-type=canvas&t=fKX98J9FjU3Uqs5C-0
+
+https://www.figma.com/design/IR9Pvi1vNg3YvMFd8pgUcD/Study-Buddies?node-id=0-1&m=dev&t=oL4d5PKihPSzWPtp-1
